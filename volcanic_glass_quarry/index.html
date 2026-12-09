@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volcanic Glass Quarry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">2D QUARRY CHALLENGE</p>
+        <h1>VOLCANIC GLASS <span>QUARRY</span></h1>
+      </div>
+      <div class="level-pill" id="levelLabel">LEVEL 1 · TRAINING</div>
+    </header>
+
+    <section class="hud">
+      <div class="stat"><small>ORE SORTED</small><strong id="sorted">0 / 6</strong></div>
+      <div class="stat"><small>TIME</small><strong id="timer">90</strong></div>
+      <div class="stat"><small>DRUM POWER</small><strong id="power">0%</strong></div>
+      <div class="stat"><small>SHADOW</small><strong id="shadowStatus">DORMANT</strong></div>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="game" width="960" height="600" aria-label="Volcanic Glass Quarry game"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="modal">
+          <p class="eyebrow">THE QUARRY IS WAITING</p>
+          <h2 id="overlayTitle">Separate the mixed ores</h2>
+          <p id="overlayText">Move around the quarry, collect mixed ore, then bring it to the centrifuge. Spin the drum to send ore into the outer collector rings. Keep moving: the shadow follows your path after three seconds.</p>
+          <button id="startBtn">START LEVEL 1</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="controls">
+      <span><kbd>W A S D</kbd> / <kbd>ARROWS</kbd> Move</span>
+      <span><kbd>SPACE</kbd> Spin drum</span>
+      <span><kbd>E</kbd> Load / unload ore</span>
+      <span><kbd>1</kbd> Level 1</span>
+      <span><kbd>2</kbd> Level 2</span>
+      <button id="pauseBtn" class="small-btn">PAUSE</button>
+      <button id="restartBtn" class="small-btn">RESTART</button>
+    </footer>
+    <p class="tip" id="tip">Tip: collect glowing ore chunks, then stand near the centrifuge and press E.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
